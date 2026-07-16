@@ -3,43 +3,24 @@ Hospital Management System
 A Microservices-based Hospital Management System built using Java 21, Spring Boot, Spring Cloud, MySQL, Apache Kafka, Docker, and Eureka Service Discovery.
 
 The application demonstrates a modern distributed architecture with independent services communicating through REST APIs using OpenFeign and event-driven communication using Apache Kafka
-                        +-------------------+
-                        |   API Gateway     |
-                        |      :8080        |
-                        +---------+---------+
-                                  |
-          ------------------------------------------------
-          |                     |                        |
-          |                     |                        |
-          v                     v                        v
-+----------------+    +----------------+    +----------------------+
-| Patient Service|    | Doctor Service |    | Appointment Service  |
-|     :8081      |    |     :8082      |    |        :8083         |
-+----------------+    +----------------+    +----------+-----------+
-                                                         |
-                                                         |
-                                                         v
-                                                +------------------+
-                                                | Apache Kafka     |
-                                                | Topic:           |
-                                                | appointment-events|
-                                                +--------+---------+
-                                                         |
-                                                         v
-                                                +------------------+
-                                                | Notification     |
-                                                | Service :8084    |
-                                                +------------------+
-
-                          +--------------------+
-                          Technology Stack
+                    
+                                        
 Backend: Java 21,Spring Boot 4.1,Spring Data JPA,Hibernate ORM,Spring Validation
+
 Microservices & Cloud: Spring Cloud,Eureka Discovery Server,Spring Cloud Gateway,OpenFeign,Spring Cloud LoadBalancer
+
 Messaging:Apache Kafka,Event-Driven Architecture
+
 Database:MySQL 8
+
 DevOps & Tools:Docker,Maven,Postman,Git,GitHub
+
 Microservices : API Gateway	8080 ,Patient Service	8081 ,Doctor Service	8082 ,Appointment Service	8083 ,Notification Service	8084
+
 Eureka Server	8762 ,Kafka	9092
+<img width="1357" height="670" alt="Eureka Server" src="https://github.com/user-attachments/assets/54e54c3e-3050-44ae-b3a7-e680f278bad3" />
+
+
 Features: 
 Patient Service
 Create Patient
@@ -193,33 +174,17 @@ Doctor Service
 Appointment Service
 Notification Service
 API Gateway
-Future Enhancements
-JWT Authentication and Authorization
-Role-Based Access Control
-Spring Security Integration
-Email Notifications
-SMS Notifications
-Docker Compose for complete infrastructure
-Kubernetes Deployment
-Centralized Configuration Server
-Distributed Tracing using Zipkin
-Resilience4j Circuit Breaker
-Monitoring using Prometheus and Grafana
-Project Highlights
-Microservices Architecture
-API Gateway Pattern
-Service Discovery Pattern
-Event-Driven Architecture
-RESTful APIs
-DTO Pattern
-Global Exception Handling
-OpenFeign Integration
-Kafka Messaging
-Docker Integration
+
+<img width="1262" height="697" alt="Notification Service Postman" src="https://github.com/user-attachments/assets/5c8c2e7f-3878-46b0-9139-7b4cfe9fea69" />
+<img width="690" height="603" alt="API Gateway" src="https://github.com/user-attachments/assets/11cee51d-181f-4c51-a542-46b5c0592871" />
+<img width="1102" height="316" alt="Notification Service_Intellij Notification message by Kafka" src="https://github.com/user-attachments/assets/ece1b0f2-aa39-41df-95ca-2eeaeaf8f32d" />
+
+
+
 Author
 
 Vrushali Phaltane
-
+portfolio link: https://vrushali-phaltane.vercel.app/
 Java Backend Developer | Spring Boot | Microservices | Kafka | Docker | SQL | Angular
                           | Eureka Discovery   |
                           | Server :8762       |
